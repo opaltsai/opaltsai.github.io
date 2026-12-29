@@ -16,9 +16,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Noto+Sans+TC:wght@300;400;500&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/site.css?v=4adb8e22">
+<link rel="stylesheet" href="../../assets/site.css?v=6388d83e">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "@id": "https://opaltsai.github.io/#opal", "name": "Opal Tsai", "alternateName": ["Opal", "Opal 教練", "Opal Life Coach"], "jobTitle": "人生職涯教練（Life Coach）", "description": "Opal Tsai 是台灣的人生職涯教練（Life Coach）、講師，陪伴努力、卻卡在人生轉折或育兒中的女性，看見自己，找到人生下一步的職涯選擇。", "url": "https://opaltsai.github.io/", "nationality": "TW", "knowsLanguage": "zh-Hant", "alumniOf": {"@type": "CollegeOrUniversity", "name": "國立政治大學"}, "knowsAbout": ["人生職涯教練", "Life Coaching", "職涯轉換", "自我價值", "自我覺察", "角色轉換"], "sameAs": ["https://www.threads.com/@bogue_lifecoach", "https://www.instagram.com/bogue_lifecoach/", "https://portaly.cc/opal.coaching", "https://opalcoaching.kit.com/"]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "10 個「找回人生方向感」的小秘訣", "description": "人生迷惘、不知道下一步？人生職涯教練 Opal Tsai 分享 10 個「找回人生方向感」的小秘訣：疲憊時不要急著做重大決定、把「應該」跟「想要」分開、先走一個最小的下一步。", "inLanguage": "zh-Hant-TW", "datePublished": "2026-09-23", "dateModified": "2026-12-24", "author": {"@id": "https://opaltsai.github.io/#opal"}, "publisher": {"@id": "https://opaltsai.github.io/#opal"}, "mainEntityOfPage": "https://opaltsai.github.io/articles/ten-ways-to-find-direction/", "image": "https://opaltsai.github.io/assets/img/hero.jpg"}</script>
+<script>if(location.host==='opaltsai.github.io'){window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());gtag('config','G-MHHPFJF2K6',{allow_google_signals:false,allow_ad_personalization_signals:false});
+var _g=document.createElement('script');_g.async=true;_g.src='https://www.googletagmanager.com/gtag/js?id=G-MHHPFJF2K6';document.head.appendChild(_g);}</script>
 </head>
 <body class="hv3 av1 qv3 cv2 qp2 qc2 cf2 bd5 lf2 lp3 bf2">
 <script>document.documentElement.classList.add('js')</script>
@@ -74,7 +77,7 @@
   <p class="foot-role">人生職涯教練｜Life Coach</p>
   <p class="foot-links"><a href="../../">首頁</a><a href="https://www.threads.com/@bogue_lifecoach" rel="me noopener" target="_blank">Threads</a><a href="https://www.instagram.com/bogue_lifecoach/" rel="me noopener" target="_blank">Instagram</a><a href="../../newsletter/">電子報《Opal來信》</a><a href="mailto:bogue.memo@gmail.com">來信聯絡</a></p>
   <p class="foot-copy foot-share"><span>歡迎分享文章連結。</span><span>如需轉載全文，請先來信取得同意。</span></p>
-  <p class="foot-copy">© Opal Life Coaching. All Rights Reserved.</p>
+  <p class="foot-copy foot-share"><span>© Opal Life Coaching. All Rights Reserved.</span> <span><a class="foot-pv" href="../../privacy/">隱私說明</a></span></p>
 </div></footer>
 <script>
 (function(){
@@ -91,7 +94,7 @@
       var b=f.querySelector('button'),m=f.querySelector('.kitmsg'); b.disabled=true;
       fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}})
         .then(function(r){return r.json().then(function(d){return {ok:r.ok,d:d}},function(){return {ok:r.ok,d:{}}})})
-        .then(function(x){ if(x.ok&&x.d.status!=='failed'&&!x.d.errors){f.classList.add('done');m.hidden=false;if(m.scrollIntoView)m.scrollIntoView({block:'center',behavior:'smooth'});} else {f.submit();} })
+        .then(function(x){ if(x.ok&&x.d.status!=='failed'&&!x.d.errors){f.classList.add('done');if(window.gtag)gtag('event','generate_lead',{form_page:location.pathname});m.hidden=false;if(m.scrollIntoView)m.scrollIntoView({block:'center',behavior:'smooth'});} else {f.submit();} })
         .catch(function(){f.submit();});
     });
   });
