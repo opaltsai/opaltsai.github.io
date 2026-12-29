@@ -668,7 +668,7 @@ main h1,main h2,main h3{text-wrap:balance}
 .inv li::before{content:"";position:absolute;left:4px;top:calc(5px + .925em - 3.5px);width:7px;height:7px;border-radius:50%;background:var(--green)}
 .inv-n{margin:16px 0 0;font-size:14.5px;color:var(--mute)}
 @media(max-width:480px){#invite .btn{padding-left:10px;padding-right:10px;white-space:nowrap;letter-spacing:0;justify-content:center}}
-.fitall{margin:34px 0 0;padding:18px 0 0;border-top:1px solid rgba(184,153,90,.45);font-size:17px;line-height:1.9}.fitall b{color:#8a6a2f;font-weight:600;letter-spacing:.08em;margin-right:16px}.fitall span{display:inline-block}
+.fitall{margin:34px 0 0;padding:18px 0 0;border-top:1px solid rgba(184,153,90,.45);font-size:17px;line-height:1.9}.cvg h4{font-weight:500;font-size:18px;letter-spacing:.14em}.fitall b{color:#8a6a2f;font-weight:500;letter-spacing:.08em;margin-right:16px}.fitall span{display:inline-block}
 .fb3{display:grid;grid-template-columns:repeat(3,1fr);gap:0 44px;margin-top:40px;text-align:left}.fb3 h3{margin:0;padding:18px 0 6px;border-top:1.5px solid #b8955a;font:500 15px/1.6 "Noto Sans TC",sans-serif;color:#8a6a33;letter-spacing:.14em}
 .fb3 ul{list-style:none;margin:0;padding:0}.fb3 li{padding:14px 0;border-bottom:1px solid rgba(40,68,54,.18);font:600 17.5px/1.75 "Noto Serif TC",serif;color:var(--green);word-break:keep-all;overflow-wrap:anywhere}.fb3 li:last-child{border-bottom:0}
 @media(max-width:800px){.fb3{grid-template-columns:1fr;margin-top:28px}.fb3 div{margin-bottom:18px}.fb3 div:last-child{margin-bottom:0}}
@@ -689,7 +689,7 @@ main h1,main h2,main h3{text-wrap:balance}
 .kitmsg{margin:4px 0 0;padding:20px 20px 20px 66px;position:relative;border-radius:14px;background:#fff;border:1.5px solid var(--gold);border-top-width:5px;box-shadow:0 20px 40px -14px rgba(40,68,54,.38),0 4px 12px -3px rgba(40,68,54,.16);color:var(--ink);font-size:15.5px;line-height:1.9}
 .kitmsg b{display:block;font:600 21px/1.6 "Noto Serif TC",serif;letter-spacing:.04em;color:var(--green)}
 .kitmsg::before{content:"✓";position:absolute;left:22px;top:22px;width:29px;height:29px;border-radius:50%;background:var(--green);color:#fff;font:700 16px/29px "Noto Sans TC",sans-serif;text-align:center}
-.kitmsg .mk{font-weight:600;color:var(--green);padding-bottom:4px;background:linear-gradient(transparent 80%,#ecdabd 80%);-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.kitmsg .mk{font-weight:500;color:var(--green);padding-bottom:4px;background:linear-gradient(transparent 80%,#ecdabd 80%);-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .kitform.done{max-width:520px}
 .door .kitform{margin-top:4px;max-width:none}
 #newsletter{scroll-margin-top:110px}
