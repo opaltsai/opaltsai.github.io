@@ -1,0 +1,36 @@
+# Opal Tsai｜人生職涯教練（Life Coach）
+
+> Opal Tsai 是台灣的人生職涯教練（Life Coach）、講師，陪伴努力、卻卡在人生轉折或育兒中的女性，看見自己，找到人生下一步的職涯選擇。提供一對一人生卡點諮詢與講座。
+
+## 頁面
+- [首頁](https://opaltsai.github.io/)
+- [關於 Opal](https://opaltsai.github.io/about/)：故事、資歷、相信的事
+- [一對一人生卡點諮詢](https://opaltsai.github.io/coaching/)：怎麼進行、《90天清晰旅程》陪跑、常見來談議題、客戶見證、常見問題
+- [5 分鐘，人生職涯卡點診斷](https://opaltsai.github.io/diagnosis/)：免費的自我檢測
+- [講座邀約](https://opaltsai.github.io/speaking/)：講題方向「人生職涯與自我覺察」
+- [文章](https://opaltsai.github.io/articles/)：那些說不出口的累、卡住的時候怎麼選下一步、當了媽媽之後，以及常見的疑問：教練是什麼
+  - [教練(Coaching) 是什麼？與諮商有什麼不同？](https://opaltsai.github.io/articles/what-is-coaching/)
+  - [科學 vs. 身心靈，我的Coaching到底歸哪一類？](https://opaltsai.github.io/articles/coaching-science-or-spiritual/)
+  - [你現在的工作是為了「證明自己」還是「成全自己」](https://opaltsai.github.io/articles/prove-or-fulfill-yourself/)
+  - [上一次妳在工作中說「好」的時候，心裡有多「不好」?](https://opaltsai.github.io/articles/saying-yes-at-work/)
+  - [拖延 — 反映我們卡住的情緒](https://opaltsai.github.io/articles/procrastination-and-emotions/)
+  - [當「應該」轉換成「我選擇」，用更自由的心情，去成為更好的自己](https://opaltsai.github.io/articles/from-should-to-i-choose/)
+  - [30–45 歲，「人生的尖峰時刻」：那我自己呢？](https://opaltsai.github.io/articles/rush-hour-of-life-30-45/)
+  - [很會分析的人，常常是最難做決定的人](https://opaltsai.github.io/articles/good-at-analysis-hard-to-decide/)
+  - [「接送」這件事，不只是交通](https://opaltsai.github.io/articles/school-run-emotional-labor/)
+  - [真正讓人累的，是那些咽下去的真心話](https://opaltsai.github.io/articles/unspoken-words-make-us-tired/)
+  - [「明明所有事情都做到了」，卻常有說不出的焦慮？這 7 件事值得慢慢看](https://opaltsai.github.io/articles/did-everything-still-anxious/)
+  - [當媽媽後，要學會「少做」的 5 件事](https://opaltsai.github.io/articles/five-things-to-do-less-as-a-mom/)
+  - [先把孩子的水壺裝滿，才發現自己一整天沒喝水](https://opaltsai.github.io/articles/always-putting-yourself-last/)
+  - [不是不喜歡當媽媽，也不是不喜歡工作](https://opaltsai.github.io/articles/switching-roles-is-tiring/)
+  - [10 個「找回人生方向感」的小秘訣](https://opaltsai.github.io/articles/ten-ways-to-find-direction/)
+  - [先不要急著問自己「我要不要離職」](https://opaltsai.github.io/articles/before-asking-should-i-quit/)
+  - [很能撐的人，離職條件常常只有一個](https://opaltsai.github.io/articles/when-strong-people-quit/)
+  - [人生最難的，是允許自己暫時沒有答案](https://opaltsai.github.io/articles/allow-yourself-no-answer-yet/)
+- [電子報《Opal來信》](https://opaltsai.github.io/newsletter/)：每個月一封信
+
+## 聯絡
+- 預約諮詢：https://calendly.com/opal-coaching/60min?utm_source=website&utm_medium=referral&utm_content=ai
+- 講座與合作來信：bogue.memo@gmail.com
+- Threads：https://www.threads.com/@bogue_lifecoach
+- Instagram：https://www.instagram.com/bogue_lifecoach/
