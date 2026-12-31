@@ -628,6 +628,7 @@ a.jl{color:inherit;text-decoration:underline;text-decoration-color:var(--gold);t
 @media(max-width:700px){.fx2{grid-template-columns:1fr;padding:34px 24px 28px}.fx2 .fxt{order:3;margin:28px 0 14px}.fx2 .kitform{order:4}.fx2 .fxn{order:5;text-align:left}.fx2 .tkf{order:2}.dg2{padding:34px 24px 28px}}
 
 main p,main li,main summary,main blockquote{word-break:keep-all;overflow-wrap:anywhere;text-wrap:pretty}
+@supports (font:-apple-system-body){main p,main li,main summary,main blockquote{text-wrap:wrap}}
 .zhp{display:inline-block}.nb{white-space:nowrap}
 .hq{display:block;padding-left:1em;text-indent:-1em}.hq *{text-indent:0}
 .hq{font:inherit!important;color:inherit!important;letter-spacing:inherit!important;margin:0!important;border:0!important;background:none!important}
@@ -652,6 +653,7 @@ main h1,main h2,main h3{text-wrap:balance}
 .who{word-break:keep-all}
 @media(max-width:372px){main .vlist li{font-size:13.6px}main .tq h3{font-size:18px}}
 @media(max-width:600px){main .phead h1{font-size:24px;letter-spacing:.02em;text-wrap:pretty}main .arts h3,main .ac h3{letter-spacing:0;overflow-wrap:normal}}
+@supports (font:-apple-system-body){@media(max-width:600px){main .phead h1{text-wrap:wrap}}}
 .zhp,.nb{font:inherit!important;color:inherit!important;letter-spacing:inherit!important;margin:0!important;padding:0!important;border:0!important;background:none!important}
 @media(min-width:901px) and (max-width:1120px){.top nav{gap:15px;flex-wrap:nowrap}.top nav a{white-space:nowrap}.brand{letter-spacing:.14em}}
 .ctan{display:inline-flex;flex-direction:column;align-items:center;margin-top:30px;max-width:100%}
